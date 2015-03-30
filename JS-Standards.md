@@ -84,6 +84,7 @@ for (var index in arr) {
 for (var index in arr) {
   indexes.push(index);
 }
+```
 
 ## Don't commit debug statements
 
